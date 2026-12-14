@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.12 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+- Refresh grip to v0.4.4 and termcolor-diagnostics to v0.1.20.
+
 ## 0.2.11 — 2026-11-20
 
 - Support Lean v4.36.0.
