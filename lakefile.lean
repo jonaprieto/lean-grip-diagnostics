@@ -7,11 +7,11 @@ package «grip-diagnostics» where
 
 require grip from git
   "https://github.com/jonaprieto/lean-grip.git"
-  @ "v0.4.3"
+  @ "v0.4.4"
 
 require «termcolor-diagnostics» from git
   "https://github.com/jonaprieto/lean-termcolor-diagnostics.git"
-  @ "v0.1.19"
+  @ "v0.1.20"
 
 @[default_target]
 lean_lib GripDiagnostics where
